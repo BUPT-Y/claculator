@@ -325,13 +325,3 @@ Output set to octal.
 - Random numbers are generated using `std::rand()`; seed with `seed <n>` for reproducible sequences.
 
 ---
-
-## License
-
-This project is licensed under the MIT License. See the version information (`-v`) for details.
-
----
-
-Enjoy calculating!
-```
-
