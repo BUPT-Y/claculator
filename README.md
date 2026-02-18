@@ -1,6 +1,6 @@
-以下是一份详细的 README 文件，涵盖了计算器的所有功能、命令、函数及使用示例。
+以下是一份详细的帮助文档，涵盖了计算器的所有功能、命令、函数及使用示例。
 
-```markdown
+
 # Enhanced Command-Line Calculator
 
 A powerful command-line calculator written in C++ that supports real and complex numbers, multiple bases, angle modes, variables, history, and a wide range of mathematical functions.
@@ -24,22 +24,9 @@ A powerful command-line calculator written in C++ that supports real and complex
 - **Help & version**: `-h` and `-v` command‑line options
 
 ---
-
-## Installation
-
 ### Requirements
 - C++11 compatible compiler (g++, clang, etc.)
 
-### Compilation
-Save all source files (`*.h` and `*.cpp`) in the same directory and run:
-```bash
-g++ -std=c++11 -o calculator *.cpp
-```
-
-### Run
-```bash
-./calculator
-```
 To see help or version:
 ```bash
 ./calculator -h
